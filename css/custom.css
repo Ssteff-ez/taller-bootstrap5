@@ -1,0 +1,119 @@
+:root {
+  --color-rosa:      #DB8084;
+  --color-azul:      #23314A;
+  --color-gris-azul: #8FA1B1;
+  --color-violeta:   #502A50;
+  --color-raspberry: #7E2A53;
+  --color-purple:    #BA71A2;
+  --color-rose:      #ECD0EC;
+  --bs-primary:      #DB8084;
+  --bs-primary-rgb:  219, 128, 132;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fdf6f7;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+  font-family: 'Syne', sans-serif;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #23314A, #502A50, #7E2A53);
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.card-hover {
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(126, 42, 83, .15) !important;
+}
+
+.icon-box {
+  width: 72px;
+  height: 72px;
+  background: rgba(219, 128, 132, .12);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.stats-section {
+  background: linear-gradient(135deg, #7E2A53, #BA71A2);
+  color: white;
+}
+
+.stats-number {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  margin-bottom: .25rem;
+  line-height: 1;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  letter-spacing: -.5px;
+}
+
+footer.bg-dark {
+  background-color: #23314A !important;
+}
+
+.footer-link:hover {
+  color: #DB8084 !important;
+}
+
+.letter-spacing {
+  letter-spacing: 1.5px;
+}
+
+input:valid,
+textarea:valid,
+select:valid {
+  border-color: #BA71A2;
+}
+
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+  border-color: #DB8084;
+}
+
+.btn-primary {
+  background-color: #DB8084;
+  border-color: #DB8084;
+  letter-spacing: .3px;
+}
+
+.btn-primary:hover {
+  background-color: #7E2A53;
+  border-color: #7E2A53;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(219, 128, 132, .2);
+  border-color: #DB8084;
+}
+
+.hero-section .badge {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+}
+
+#servicios {
+  background-color: #fdf6f7;
+}
+
+#contacto {
+  background-color: #ECD0EC !important;
+}

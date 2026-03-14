@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SteffTechAgency — Agencia de Desarrollo Web</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts: Syne + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 1 · NAVBAR RESPONSIVA
+  ════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top shadow-sm">
+    <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <div style="
+          width: 36px;
+          height: 36px;
+          background: linear-gradient(135deg, #DB8084, #7E2A53);
+          border-radius: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        ">
+          <i class="bi bi-lightning-charge-fill text-white" style="font-size: 1.1rem;"></i>
+        </div>
+        <span>
+          <span style="color: #DB8084;">Steff</span><span style="color: #fff;">Tech</span><span style="color: #8FA1B1;">Agency</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarMain"
+              aria-controls="navbarMain" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#estadisticas">Estadísticas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn-primary ms-lg-3 rounded-pill px-4">
+          Hablemos <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 2 · HERO
+  ════════════════════════════════════════ -->
+  <section class="hero-section py-5" id="inicio">
+    <div class="container py-5 text-center">
+      <span class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-25 rounded-pill px-3 py-2 mb-4 fs-6">
+        <i class="bi bi-stars me-1"></i> Agencia de Desarrollo Web
+      </span>
+      <h1 class="display-3 fw-bold text-white mb-4">
+        Transformamos ideas en<br>
+        <span class="text-primary">experiencias digitales</span>
+      </h1>
+      <p class="lead text-white-50 mx-auto mb-5" style="max-width: 560px;">
+        Construimos productos web modernos, rápidos y escalables.<br>
+        Desde la idea hasta el lanzamiento, estamos contigo.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#servicios" class="btn btn-primary btn-lg rounded-pill px-5 py-3">
+          Ver servicios <i class="bi bi-arrow-down ms-2"></i>
+        </a>
+        <a href="#contacto" class="btn btn-outline-light btn-lg rounded-pill px-5 py-3">
+          Contáctanos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 3 · CARDS DE SERVICIOS (Grid)
+  ════════════════════════════════════════ -->
+  <section class="py-5" id="servicios">
+    <div class="container py-4">
+      <h2 class="text-center fw-bold mb-2">Nuestros Servicios</h2>
+      <p class="text-center text-muted mb-5">Soluciones digitales de alto impacto para tu negocio.</p>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-code-slash fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">Desarrollo Web</h5>
+              <p class="card-text text-muted">
+                Apps web modernas, rápidas y responsivas con las últimas tecnologías del mercado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-phone fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">Diseño Responsivo</h5>
+              <p class="card-text text-muted">
+                Interfaces adaptadas a cualquier dispositivo: móvil, tablet y escritorio.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-graph-up-arrow fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">SEO & Rendimiento</h5>
+              <p class="card-text text-muted">
+                Optimización para motores de búsqueda y máximo rendimiento en todos los navegadores.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-palette fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">UI/UX Design</h5>
+              <p class="card-text text-muted">
+                Experiencias de usuario intuitivas y atractivas que convierten visitantes en clientes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-shield-lock fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">Seguridad Web</h5>
+              <p class="card-text text-muted">
+                Protección de datos y seguridad en cada capa de tu aplicación web.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body text-center p-4">
+              <div class="icon-box mb-3">
+                <i class="bi bi-cloud-arrow-up fs-1 text-primary"></i>
+              </div>
+              <h5 class="card-title fw-bold">Cloud & Hosting</h5>
+              <p class="card-text text-muted">
+                Despliegue en la nube con alta disponibilidad y escalabilidad automática.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 4 · ESTADÍSTICAS
+  ════════════════════════════════════════ -->
+  <section class="stats-section py-5" id="estadisticas">
+    <div class="container py-4">
+      <h2 class="text-center fw-bold text-white mb-2">Números que hablan</h2>
+      <p class="text-center text-white-50 mb-5">El impacto de nuestro trabajo en cifras reales.</p>
+
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3">
+          <p class="stats-number text-white">+150</p>
+          <p class="text-white-50 fw-semibold">Proyectos entregados</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stats-number text-white">98%</p>
+          <p class="text-white-50 fw-semibold">Clientes satisfechos</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stats-number text-white">+5</p>
+          <p class="text-white-50 fw-semibold">Años de experiencia</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stats-number text-white">24/7</p>
+          <p class="text-white-50 fw-semibold">Soporte técnico</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 5 · FORMULARIO DE CONTACTO
+  ════════════════════════════════════════ -->
+  <section class="py-5 bg-light" id="contacto">
+    <div class="container py-4">
+      <h2 class="text-center fw-bold mb-2">Contáctanos</h2>
+      <p class="text-center text-muted mb-5">Cuéntanos tu proyecto y te respondemos en menos de 24 horas.</p>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm p-4 p-md-5">
+            <form novalidate>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre"
+                         placeholder="Juan Pérez" required>
+                  <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">Correo electrónico</label>
+                  <input type="email" class="form-control" id="email"
+                         placeholder="juan@correo.com" required>
+                  <div class="invalid-feedback">Ingresa un correo válido.</div>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="asunto" class="form-label fw-semibold">Asunto</label>
+                <select class="form-select" id="asunto" required>
+                  <option value="">Selecciona un tema...</option>
+                  <option>Desarrollo Web</option>
+                  <option>Diseño UI/UX</option>
+                  <option>Consultoría</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="mb-4">
+                <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="5"
+                          placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                <div class="invalid-feedback">Por favor escribe tu mensaje.</div>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg rounded-pill py-3 fw-semibold">
+                  <i class="bi bi-send me-2"></i>Enviar mensaje
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECCIÓN 6 · FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="bg-dark text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold mb-3 d-flex align-items-center gap-2">
+            <div style="
+              width: 32px;
+              height: 32px;
+              background: linear-gradient(135deg, #DB8084, #7E2A53);
+              border-radius: 8px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            ">
+              <i class="bi bi-lightning-charge-fill text-white" style="font-size: 1rem;"></i>
+            </div>
+            <span>
+              <span style="color: #DB8084;">Steff</span><span style="color: #fff;">Tech</span><span style="color: #8FA1B1;">Agency</span>
+            </span>
+          </h5>
+          <p class="text-white-50 small">
+            Transformamos ideas en productos digitales de alto impacto.
+            Desarrollo web moderno, accesible y escalable.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h6 class="text-uppercase text-white-50 fw-bold small mb-3 letter-spacing">Servicios</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none footer-link">Desarrollo Web</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none footer-link">Diseño Responsivo</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none footer-link">SEO & Rendimiento</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none footer-link">UI/UX Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h6 class="text-uppercase text-white-50 fw-bold small mb-3 letter-spacing">Contacto</h6>
+          <ul class="list-unstyled text-white-50 small">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Valledupar, Colombia</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2"></i>ssteff@techagency.co</li>
+            <li class="mb-2"><i class="bi bi-telephone me-2"></i>+57 300 123 4567</li>
+          </ul>
+        </div>
+
+      </div>
+      <hr class="border-secondary mt-4 mb-3">
+      <div class="text-center text-white-50 small">
+        &copy; 2026 SteffTechAgency. Todos los derechos reservados. — Hecho con
+        <i class="bi bi-heart-fill text-danger mx-1"></i> y Bootstrap 5
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (para navbar toggler) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
